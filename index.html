@@ -496,10 +496,15 @@ html.sdt .mq-esq{
 /* ⚠️ A cena NAO pode ter altura fixa: a lamina das Consideracoes mora dentro
    dela agora. Quem fornece a pista do deslize e o .perc-espaco (150svh), e o
    pino segue preso enquanto a lamina sobe — que e o efeito pedido. */
-html.sdt .percursos-scene{ timeline-scope:--percurso; }
+/* 🎚️ VELOCIDADE DO DESLIZE (dez/2026): o Daniel achou a entrada "meio lenta" no celular. A pista era 150svh
+   (1,5 tela de rolagem); agora é 100svh = 1,5× mais rápido, com a MESMA travadinha proporcional (34%).
+   Calibrável por `?deslize=1.5` (o tempo antigo, pra comparar) ou `?deslize=0.8` (mais rápido) — o JS da
+   ENTRADA LENTA lá embaixo põe o valor em --perc-pista. O marcador é SEMPRE a pista + 100svh, senão o fim do
+   deslize deixa de casar com a subida da lâmina das Considerações. */
+html.sdt .percursos-scene{ timeline-scope:--percurso; --perc-pista:100svh; }
 .perc-espaco{ height:0; }
-html.sdt .perc-espaco{ height:150svh; }
-html.sdt .perc-timer{ display:block; height:250svh; margin-bottom:-250svh; pointer-events:none; view-timeline-name:--percurso; view-timeline-axis:block; }
+html.sdt .perc-espaco{ height:var(--perc-pista,100svh); }
+html.sdt .perc-timer{ display:block; height:calc(var(--perc-pista,100svh) + 100svh); margin-bottom:calc(-1 * (var(--perc-pista,100svh) + 100svh)); pointer-events:none; view-timeline-name:--percurso; view-timeline-axis:block; }
 html.sdt .perc-pin{ position:sticky; top:0; height:100svh; overflow:hidden; }
 /* 🔑 DECK DE CARTAS NA HORIZONTAL (pedido do Daniel, ago/2026).
    Antes a FAIXA inteira deslizava pra esquerda: os dois cartazes andavam
@@ -2835,6 +2840,9 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
        honesto: quem usa isto não é só a subida lenta (o carrossel de frases
        da Bilheteria também), e classe com nome errado vira armadilha. */
     document.documentElement.classList.toggle('sdt', LENTA);
+    /* 🎚️ `?deslize=1.5` calibra a pista do cartaz dos percursos (ver "VELOCIDADE DO DESLIZE" no CSS) */
+    var dz=parseFloat(q.get('deslize')), cena=document.querySelector('.percursos-scene');
+    if(cena && dz>=0.3 && dz<=3) cena.style.setProperty('--perc-pista', (dz*100)+'svh');
     if(LENTA){
       /* o marcador nasce por JS, não no HTML: assim, num navegador sem
          suporte, a página não ganha nem um nó a mais */
