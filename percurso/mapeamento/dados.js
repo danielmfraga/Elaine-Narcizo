@@ -24,6 +24,19 @@
      da capa são de autoria do site, derivados do "Propósito"; (6) as telas
      "Dois instrumentais", "Como preencher", o aviso de privacidade e o texto da pausa
      foram escritos para o formato digital.
+     (O item 3 deixou de existir: na versão 1.0 o texto novo da Elaine substituiu o parágrafo inteiro.)
+
+   🟢 VERSÃO 1.0 (dez/2026) — CORREÇÕES DA ELAINE APLICADAS (docx "correciones - mapeamento"): 35 trechos,
+     com o texto novo copiado do documento dela (nunca redigitado). Telas continuam as MESMAS 60, na mesma
+     ordem, e `versao` continua 1: quem está no meio do percurso não perde nada nem cai em outra tela.
+     Interpretações minhas — CONFIRMAR COM ELA:
+       (a) "A chuva, o verão, o silêncio": o texto que ela pediu entrou ANTES das perguntas; a pergunta da luz
+           foi reescrita e as 7 perguntas novas entraram DEPOIS das antigas (as antigas foram mantidas);
+       (b) revisão "4 horas": as 13 perguntas novas foram ACRESCENTADAS às 5 que já existiam (agora são 18);
+       (c) revisão "prazer e cuidado": +3 perguntas e o texto final que ela notou que faltava.
+     Ajustes de pontuação meus no texto dela: "permite, agora, revisitar" (faltava vírgula); "observar quem
+     não aparece" (sobrava vírgula); ponto final em "…com atenção e profundidade."
+     Os experimentos de ÁUDIO e INGLÊS saíram desta versão: estão no branch local experimento/audio-ingles.
    ============================================================================ */
 
 window.PERCURSO = {
@@ -171,7 +184,7 @@ window.PERCURSO = {
     { tipo: "leitura", fase: "brilho", etiqueta: "Instrumental II", titulo: "Uma pequena vivência",
       blocos: [
         "E para pensarmos e ressignificarmos essas questões, que envolvem deslocamentos de perspectivas em relação a nossas prioridades, ressignificação do cuidado e abertura de percepções para como lidamos com o tempo, vamos fazer agora uma pequena vivência. Pequena, mas fundamental.",
-        "É um convite para direcionarmos nossa atenção e inteligência para aspectos pouco convencionais ou frequentemente negligenciados nas relações que estabelecemos.",
+        "É um convite para direcionarmos nossa atenção e sensibilidade para aspectos pouco convencionais ou frequentemente negligenciados nas relações que estabelecemos.",
         "Vamos lá, então… Para este exercício, pegue uma folha de papel e uma caneta, em seguida responda às questões que virão — aqui ou no papel.",
         { destaque: "É fundamental que você não leia as questões em sequência. Leia a primeira, então responda. E só então, passe para a próxima pergunta, combinado?" }
       ],
@@ -209,7 +222,7 @@ window.PERCURSO = {
 
     { tipo: "leitura", fase: "brilho", etiqueta: "Segundo princípio", titulo: "A autenticidade do autocuidado",
       blocos: [
-        "Refletir sobre a necessidade de autenticidade do autocuidado. Como podemos falar em autocuidado verdadeiro se deixamos toda a responsabilidade e conhecimento desse cuidado nas mãos dos outros? É crucial que, em algum sentido ou aspecto, forjemos nosso próprio autocuidado, e que isto seja resultado de uma escuta atenta e respeito por nós mesmos. Nesse sentido, o autocuidado deve ser um espaço no qual nos surpreendemos, onde nos redescobrimos. Muitas vezes, associamos a criatividade a outras dimensões da vida, mas sermos criativos e autênticos em relação ao nosso autocuidado pode ser uma das formas mais consistentes de liberdade, saúde e beleza. Devemos encontrar maneiras originais de nos cuidarmos. Ao fazer do autocuidado um espaço de autenticidade e criatividade, mudamos as formas de relação conosco mesmos."
+        "O que acontece quando o autocuidado deixa de ser uma obrigação e se torna uma expressão de autenticidade? Como podemos falar em autocuidado verdadeiro se deixamos toda a responsabilidade e conhecimento desse cuidado nas mãos dos outros? É crucial que, em algum sentido ou aspecto, forjemos nosso próprio autocuidado, e que isto seja resultado de uma escuta atenta e respeito por nós mesmos. Nesse sentido, o autocuidado deve ser um espaço no qual nos surpreendemos, onde nos redescobrimos. Muitas vezes, associamos a criatividade a outras dimensões da vida, mas sermos criativos e autênticos em relação ao nosso autocuidado pode ser uma das formas mais consistentes de liberdade, saúde e beleza. Devemos encontrar maneiras originais de nos cuidarmos. Ao fazer do autocuidado um espaço de autenticidade e criatividade, mudamos as formas de relação conosco mesmos."
       ] },
 
     { tipo: "checkin", fase: "brilho", titulo: "Está tudo bem até o momento? Continuemos?",
@@ -232,19 +245,19 @@ window.PERCURSO = {
 
     { tipo: "leitura", fase: "brilho", etiqueta: "Instrumental II", titulo: "Um corpo que não é uma coisa só",
       blocos: [
-        "Dirija sua atenção à riqueza e à complexidade que compõem sua corporeidade. Pratique a arte de perceber as diversas nuances que constituem seu corpo, amplie suas formas de relação com ele. Essa atenção ajudará a liberá-la das amarras dos extremos inflexíveis. Seu corpo é uma fonte de prazer, autocuidado e autoestima, e estamos entendendo isso. Essa percepção se aprofundará quando você compreender que seu corpo não deve ser encarado como uma unidade homogênea, ou seja, sem diferenciação nele mesmo, em seus mais delicados ritmos, texturas e movimentos."
+        "Dirija sua atenção à riqueza e à complexidade que compõem sua corporeidade. Pratique a arte de perceber as diversas nuances que constituem seu corpo, amplie suas formas de relação com ele. Essa atenção ajudará a liberá-la das amarras dos extremos inflexíveis. Seu corpo é uma fonte de prazer, autocuidado e autoestima, e estamos entendendo isso. Essa percepção se aprofundará à medida que você compreender que seu corpo não é uma unidade homogênea e indiferenciada, mas um território complexo, constituído por delicados ritmos, diversas texturas, sensações e movimentos que se transformam continuamente."
       ] },
 
     { tipo: "leitura", fase: "brilho", rotulo: "Misturados venceremos!", etiqueta: "Instrumental II", titulo: "Misturados venceremos!",
       blocos: [
-        "Estamos, atualmente, em uma condição de limitação profunda, incapazes de construir diálogos verdadeiramente significativos, compartilhar experiências genuínas e nos conectarmos completamente com pessoas, ambientes e circunstâncias. Em resumo, nossa capacidade de nos misturarmos e vivenciarmos plenamente a vida encontra-se consideravelmente restringida.",
-        "Estabelecemos um padrão em nossas relações, procurando afinidades em aspectos como classe social, idade, formação cultural, visões políticas, gênero e outros. Essa busca por similaridades nos oferece uma sensação de conforto e familiaridade, fortalecendo apenas o que já conhecemos e aceitamos (e é intrigante notar que, ao fato de estarmos ilhados em nossas relações habituais, damos o nome de segurança)."
+        "Vivemos, atualmente, sob profundas limitações relacionadas a nossa capacidade de estabelecer diálogos significativos, compartilhar sentimentos genuínos e nos vincular de maneira plena com as pessoas, os ambientes e as circunstâncias que nos cercam. Em resumo, nossa capacidade de nos misturarmos e vivenciarmos plenamente a vida encontra-se consideravelmente reduzida.",
+        "Construímos padrões para nossas relações, buscando afinidades de classe social, idade, formação cultural, posicionamentos políticos e gênero, entre outras. Aproximamo-nos daqueles que compartilham características e perspectivas semelhantes às nossas, encontrando conforto e familiaridade nessa identificação. Contudo, essa tendência também nos mantém restritos ao que já conhecemos e aceitamos. É curioso perceber que, muitas vezes, chamamos de segurança esse confinamento às relações habituais, como se estar entre semelhantes fosse o mesmo que estar verdadeiramente seguros."
       ] },
 
     { tipo: "leitura", fase: "brilho", etiqueta: "Instrumental II", titulo: "Os mesmos papéis de sempre",
       blocos: [
-        "É fundamental reconhecer que restringir a diferenciação entre os nossos relacionamentos é a forma mais eficaz de manter o mundo inalterado. Mas, e aqui é o ponto fundamental, a mudança significativa não reside apenas na introdução de novos sujeitos, mas sim na transformação das interações entre sujeitos. Em outras palavras, para alcançar um mundo diferente, mais terno e com mais sentido, é necessário modificar a maneira como nos relacionamos umas com as outras.",
-        "Enquanto continuarmos desempenhando os mesmos papéis de sempre e encaixando os outros em seus papéis habituais, estaremos meramente replicando a mesma dinâmica relacional, variando apenas os indivíduos envolvidos, seja com relação ao nosso corpo, uma flor ou uma pessoa. Não é suficiente apenas estabelecer conexões; é fundamental compreender a base subjacente a essas conexões."
+        "É fundamental compreender que limitar a diversidade e a diferenciação em nossas relações é uma das maneiras mais eficazes de manter o mundo exatamente como está. Mas há um aspecto essencial nessa reflexão: a transformação significativa não depende apenas da chegada de novos sujeitos, mas, sobretudo, da mudança na qualidade das interações que estabelecemos com eles. Em outras palavras: precisamos transformar a maneira como nos relacionamos uns com os outros.",
+        "Enquanto continuarmos ocupando os mesmos papéis de sempre e atribuindo aos outros posições previamente estabelecidas, estaremos apenas reproduzindo o mesmo de sempre, ainda que os indivíduos envolvidos sejam diferentes. Isso vale para a relação que estabelecemos com nosso próprio corpo, com uma flor ou com outra pessoa."
       ] },
 
     { tipo: "leitura", fase: "brilho", etiqueta: "Um texto da Elaine", titulo: "Sobre meus amigos",
@@ -269,26 +282,35 @@ window.PERCURSO = {
     { tipo: "leitura", fase: "brilho", rotulo: "Relações não são só humanas", etiqueta: "Instrumental II", titulo: "Relações não são só humanas",
       blocos: [
         { destaque: "Aqui, alcançamos um ponto fundamental em nossa jornada: é necessário compreender que RELAÇÕES não se limitam apenas aos SERES HUMANOS. Devemos entender que as relações sociais não são equivalentes a relações humanas!" },
-        "Podemos estabelecer vínculos com a totalidade do que existe! Isso nos convida a interagir com um mundo vasto e modalidades de existência infindáveis, mínimas existências, imensas existências, breves ou longas vidas. Somente quando percebemos que podemos nos relacionar com a totalidade da existência, nossa vida pode ser enriquecida pelas diversas nuances, ambivalências, cores, significados, ritmos e mudanças que compõem o mundo."
+        "Podemos estabelecer vínculos com tudo aquilo que existe! Essa compreensão nos convida a descobrir a imensa pluralidade da existência, em suas mais diversas manifestações: delicadas ou grandiosas, breves ou duradouras, evidentes ou quase imperceptíveis, sutis ou intensas.",
+        "Quando ampliamos nossa capacidade de nos relacionar com essa diversidade, permitimos que nossa própria vida seja atravessada por diferentes nuances, cores, significados, ritmos e transformações. É nessa abertura à diversidade que nossa própria vida se expande, ganha profundidade e se torna mais plena de sentido."
       ] },
 
     { tipo: "leitura", fase: "brilho", etiqueta: "Instrumental II", titulo: "A chuva, o verão, o silêncio",
       blocos: [
+        "É importante compreender que é justamente aqui que começa a se desenvolver uma qualidade de atenção mais reveladora e libertadora: aquela que nos permite perceber a natureza dos vínculos que estabelecemos com tudo aquilo que nos cerca. Para cultivá-la, experimente refletir sobre as seguintes perguntas:",
         { lista: [
           "Como me relaciono com as estações do ano, os demais seres vivos, as plantas, a água, e com o que consumo e descarto?",
           "Todos nós possuímos uma relação com a chuva, mas que natureza essa relação assume? Será que existe apenas um único tipo de chuva?",
           "Todos nós experimentamos o verão, mas qual é a minha relação com essa estação?",
           "No outono, que aspecto da minha personalidade se destaca?",
-          "Tenho preferência pela luz matinal ou vespertina?",
+          "Tenho preferência pela luz da manhã ou do entardecer?",
           "Qual conversa estabeleço com o silêncio?",
-          "Como a neblina me faz companhia?"
+          "Como a neblina me faz companhia?",
+          "Qual é a minha estação do ano preferida e por quê?",
+          "Como minha saúde se manifesta durante o outono?",
+          "Existe alguma paisagem que me faz sentir parte de algo maior?",
+          "Como me relaciono com as diferentes texturas que encontro pelo caminho?",
+          "Quando foi a última vez que contemplei alguma coisa sem desejar possuí-la?",
+          "Que lugar o espanto e a admiração ocupam na minha vida?",
+          "Sou capaz de me deixar surpreender por aquilo que já conheço?"
         ] }
       ] },
 
     { tipo: "leitura", fase: "brilho", etiqueta: "Instrumental II", titulo: "Quem são as outras e os outros?",
       blocos: [
-        "Essa pergunta é fundamental, pois é ela que determina a amplitude e a intensidade de nossa experiência no mundo. Quanto mais diversificadas forem as respostas, mais significados podemos elaborar, mais sentimentos podemos experimentar. Ampliar o espectro de sujeitos com os quais nos relacionamos é uma questão ética que também molda nossa relevância no mundo.",
-        "Para inspirar essa discussão, abaixo, compartilho um poema que escrevi, que aborda como o estabelecimento de relações pode e deve transpor os limites das relações humanas, fundando a confiança na vida, a partir do vínculo com o mundo. Segue o poema logo abaixo:"
+        "Essa é uma pergunta essencial, pois a amplitude de nossas relações influencia diretamente a maneira como experimentamos e atribuímos sentido à existência. Quanto mais diversificados forem os sujeitos com os quais nos relacionamos, mais amplas se tornam nossas experiências e possibilidades de encontro. Essa abertura constitui também um compromisso ético, pois significa reconhecer a pluralidade da vida e nossa interdependência com tudo aquilo que nos cerca, para além dos limites do humano.",
+        "Para aprofundar essa reflexão, compartilho um poema, no qual exploro a possibilidade de estabelecer vínculos com as múltiplas manifestações da existência, reconhecendo que a confiança na vida também se constrói por meio das relações que cultivamos com as mais diversas formas de companhia."
       ] },
 
     { tipo: "leitura", fase: "brilho", rotulo: "Poema · Trincheira de vida", etiqueta: "Poema de Elaine Narcizo", titulo: "Trincheira de vida",
@@ -315,16 +337,17 @@ window.PERCURSO = {
 
     { tipo: "leitura", fase: "volta", etiqueta: "Parte 3", titulo: "Avaliação e segunda chance",
       blocos: [
-        "Após percorrermos toda essa trajetória, chegamos agora ao ponto essencial, o cerne de nosso processo. Tendo sido instigados a refletir sobre questões fundamentais, frequentemente subestimadas, estamos agora mais sensibilizados para reavaliar e dar novo sentido a muitos aspectos de nossas vidas, relacionados às nossas relações. Por favor, retome o Mapeamento das Relações que você preencheu. Vamos embarcar em um processo que abordará cada uma dessas respostas. Iremos analisar minuciosamente cada pergunta, com o objetivo de identificar questões de relevância, especialmente aquelas que podem ampliar suas perspectivas e enriquecer sua experiência no mundo.",
+        "Depois de percorrermos essa trajetória, chegamos agora a um momento central do nosso processo. As questões que exploramos até aqui nos convidaram a olhar com mais atenção para aspectos de relações que, muitas vezes, passam despercebidos ou são pouco questionados. Essa sensibilização permite, agora, revisitar suas respostas e descobrir novas possibilidades de compreendê-las e atribuir-lhes sentido.",
+        "Retome, por favor, o Mapeamento das Relações que você preencheu, caso o tenha feito no papel. A partir dele, iniciaremos um percurso de investigação de suas respostas, examinando cada questão com atenção e profundidade.",
         { destaque: "Avaliação e segunda chance, porque a vida pode ser feita de muitas segundas chances…" },
-        "Nesta etapa, provavelmente, irá fazer com que muitos outros sujeitos façam parte de suas respostas, ou seja, que você reconheça que seu campo relacional é, ou pode ser, muito mais amplo e diversificado do que você imaginou até o momento. Esse é, sem dúvida, o tesouro inestimável que você tem."
+        "Esta etapa provavelmente revelará a presença de muitos outros sujeitos em suas respostas, permitindo que você reconheça o quanto seu campo relacional pode ser mais amplo e diversificado do que imaginou até aqui. Descobrir isso é, sem dúvida, um dos tesouros mais preciosos que você possui."
       ] },
 
     { tipo: "leitura", fase: "volta", etiqueta: "Parte 3", titulo: "Um tesouro inestimável",
       blocos: [
-        "Compreender que não estamos tão isoladas como às vezes supomos, ou como nos fazem acreditar, é a verdadeira essência da liberdade, pois a medida das nossas possibilidades e oportunidades está intrinsecamente relacionada à multiplicidade das nossas relações.",
-        "Esse exercício de reconhecer a riqueza de suas relações é, como mencionado anteriormente, um tesouro inestimável. Um tesouro que lhe proporcionará alegria, vitalidade, fé e inúmeras outras formas de felicidade.",
-        "É uma forma de nascimento ou renovação saber que existem inúmeras formas de amores, amigos, confidentes e companheiros de viagem. É muito importante que você faça um exercício crítico, no qual você reconheça e reflita sobre o empobrecimento de seu campo relacional. Esta questão é incontornável. No entanto, o movimento mais importante é o esforço para reconhecer que suas relações são mais ricas do que o que você julga. Talvez, isso não estivesse tão claro, até aqui."
+        "Compreender que não estamos tão isoladas quanto muitas vezes imaginamos, ou somos levadas a acreditar, é uma das experiências mais libertadoras que podemos vivenciar. Afinal, a amplitude de nossas possibilidades e oportunidades está profundamente relacionada à diversidade dos vínculos que estabelecemos.",
+        "Reconhecer a riqueza de nosso campo relacional é, como mencionado anteriormente, um verdadeiro tesouro. Um tesouro capaz de nutrir nossa alegria, vitalidade, confiança na vida e inúmeras outras formas de felicidade e contentamento.",
+        "Há algo profundamente regenerador em descobrir que existem muitas formas de amar e fazer amigos e que são numerosos nossos companheiros para a aventura da vida. Por isso, é importante exercitar um olhar crítico sobre o possível empobrecimento de suas relações. Mas há um movimento igualmente importante: descobrir que suas relações talvez sejam muito mais ricas, diversas e significativas do que você costuma reconhecer. Talvez essa riqueza sempre tenha estado presente, mas agora é o momento de reconhecê-la, aproximar-se dela e permitir-se desfrutar de tudo o que ela pode oferecer."
       ] },
 
     { tipo: "leitura", fase: "volta", etiqueta: "Parte 3", titulo: "Como vamos rever as respostas",
@@ -340,11 +363,11 @@ window.PERCURSO = {
       reflexoes: [
         "Existe algum banco em suas respostas? Se não, por que não?",
         "O que significa quando apenas sua família aparece como resposta?",
-        "O que isso implica quando somente pessoas muito íntimas são mencionadas em suas respostas?",
-        "Considerando uma abordagem mais madura, por que não considerar conversar, formalizar um acordo e pedir emprestado esse valor, que não é excessivamente alto, a um grupo maior de pessoas? Existe uma conotação de infantilização nesse sentido?",
+        "O que implica quando somente pessoas muito íntimas são mencionadas em suas respostas?",
+        "O que impede você de conversar com um grupo maior de pessoas, propor um acordo e solicitar o empréstimo desse valor, que não é particularmente elevado? Será que você já considerou essa possibilidade ou tem deixado de recorrer a outras pessoas por algum motivo? Que barreiras, receios podem estar impedindo você de ampliar suas possibilidades de apoio?",
         "Como o dinheiro está profundamente associado à intimidade? Você observa algum tipo de associação mal resolvida entre dinheiro e intimidade?",
-        "Qual seria a diferença em suas respostas se o valor fosse de R$ 10.000, e o que isso implicaria?",
-        "Mulheres: existem várias mulheres em suas respostas?",
+        "Qual seria a diferença em suas respostas se o valor fosse de R$ 10.000? O que essa mudança revelaria?",
+        "Existem várias mulheres em suas respostas? O que isso pode revelar?",
         "Há algum jovem mencionado? Qual é o significado disso?"
       ],
       fecho: [
@@ -366,7 +389,7 @@ window.PERCURSO = {
         "Sua beleza é um elemento de segurança ou insegurança para você?"
       ],
       fecho: [
-        "A segurança pode ser experimentada de várias maneiras e sustentada por diferentes fontes. Quando você se baseia em um único parâmetro de segurança, acaba se tornando bastante vulnerável. O que realmente protege sua integridade física e mental é a combinação de múltiplas formas de segurança, nesse sentido, aproveite para observar como sua rede de proteção é mais sólida e abrangente do que você imagina."
+        "Existem muitas maneiras de experimentar a segurança, assim como diferentes recursos podem contribuir para sustentá-la. Quanto mais concentramos nossa confiança em uma única fonte, mais vulneráveis podemos nos tornar. A segurança se fortalece quando reconhecemos e combinamos os diversos elementos que nos oferecem proteção, confiança e estabilidade. Este é um convite para ampliar seu olhar e perceber que sua rede de proteção não se limita às pessoas com quem você conta: ela também é constituída por suas capacidades, conhecimentos, características e experiências. Talvez haja muito mais recursos à sua disposição do que você imagina."
       ] },
 
     { tipo: "revisao", fase: "volta", id: "r3", ref: "conversa", grupo: "volta", nomeGrupo: "Revisão", curto: "Conversar por 4 horas",
@@ -376,10 +399,25 @@ window.PERCURSO = {
         "Suas respostas refletem a diferença entre simplesmente jogar conversa fora e desabafar ou confidenciar? Verifica-se em suas respostas estas diversidades e modalidades de diálogo e companhia?",
         "Aprofundar em tópicos e debates é um fator significativo para a sua saúde mental? Sua lista inclui muitos parceiros para essas conversas? Qual é a sua perspectiva sobre isso?",
         "Uma caneta e uma folha de papel podem ser interlocutores importantes, concorda? Além de pessoas, existem outras formas de interlocução. Reflita sobre isso.",
-        "O presente, o agora, é interlocutor fundamental, ou apenas o passado e o futuro têm voz dentro de você?"
+        "O presente, o agora, é interlocutor fundamental, ou apenas o passado e o futuro têm voz dentro de você?",
+        "O silêncio está incluído na sua lista de interlocutores?",
+        "Você incluiu pessoas com quem pode discordar profundamente? Ou suas escolhas privilegiam quem confirma suas ideias e perspectivas?",
+        "A curiosidade é um interlocutor importante na sua vida?",
+        "A sua imaginação ocupa algum lugar nessa lista? Você consegue desenvolver diálogos longos com personagens, hipóteses e situações imaginárias? Por quê?",
+        "Você incluiu a possibilidade de conversar consigo mesma? Quais assuntos ainda não teve coragem ou disponibilidade de explorar internamente?",
+        "O desconhecido pode ser um interlocutor interessante?",
+        "Você tem interlocutores para suas perguntas sem resposta? Ou suas conversas costumam se concentrar em assuntos práticos, cotidianos e solucionáveis?",
+        "A contemplação pode ser uma forma de interlocução? Observar uma paisagem, o movimento das nuvens podem preencher uma necessidade de diálogo?",
+        "Você consegue conversar com alguém sem consultar o relógio? O que essa experiência revela sobre a qualidade da companhia?",
+        "Você conseguiria manter uma conversa de quatro horas sem falar sobre si mesma?",
+        "Você considera o papel e a caneta interlocutores suficientes para organizar pensamentos que não consegue compartilhar com outras pessoas?",
+        "A solidão é necessariamente a ausência de interlocutores?",
+        "Você está suficientemente disponível para ser surpreendida por uma conversa que não havia planejado ter?"
       ],
       fecho: [
-        "Aqui estamos abordando a importância da comunicação e da conexão, elementos essenciais que, sem eles, nos embrutecemos. A primeira comunicação fundamental é a que você estabelece consigo mesma. É interessante refletir sobre os meios que facilitam essa conexão. O processo de autoconhecimento pode ser complexo, mas também pode se manifestar de maneiras simples, como observar a respiração, manter um diário, cuidar de uma planta ou aperfeiçoar uma receita. Além disso, a comunicação com o mundo exterior envolve se manifestar e expressar suas ideias. É fascinante perceber que nossos interlocutores não são apenas pessoas, mas também diversas formas possíveis de interação. Quais são elas? Reflita sobre isso."
+        "Aqui estamos abordando a importância da comunicação e da conexão, elementos fundamentais para a nossa existência. Sem essas trocas, corremos o risco de nos embrutecer, o que significa nos distanciar de nós mesmas.",
+        "A comunicação consigo mesma favorece o autoconhecimento e pode acontecer em momentos simples, como respirar, escrever, caminhar ou contemplar. Já a comunicação com o mundo envolve expressar ideias, ouvir, compartilhar experiências e criar vínculos, que podem acontecer não apenas com pessoas, mas também com objetos, paisagens, atividades e até com o silêncio.",
+        "Assim, é importante refletir: como nos comunicamos conosco e com o mundo? Quais conexões cultivamos e quais estamos deixando de lado?"
       ] },
 
     { tipo: "revisao", fase: "volta", id: "r4", ref: "ajuda", grupo: "volta", nomeGrupo: "Revisão", curto: "Peço ajuda",
@@ -399,7 +437,14 @@ window.PERCURSO = {
         "Sua própria presença é uma fonte de prazer para você?",
         "Além do prazer sexual e do prazer físico, quais outras formas de prazer existem? Como está sua vida em relação a essas outras fontes de prazer?",
         "O sol, a lua, a chuva e o vento são capazes de lhe proporcionar prazer?",
-        "Seus sentidos, como a visão, o tato, o paladar, o olfato e a audição, desencadeiam prazer? Descreva isso."
+        "Seus sentidos, como a visão, o tato, o paladar, o olfato e a audição, desencadeiam prazer? Descreva isso.",
+        "Você cuida de muitas coisas das quais não sente prazer?",
+        "Sente prazer em coisas às quais dedica pouco tempo?",
+        "Afinal, sua vida está organizada em torno daquilo que lhe faz bem e que você deseja cultivar ou está tão ocupada atendendo às demandas alheias que tem deixado em segundo plano tanto o seu prazer quanto aquilo de que realmente gostaria de cuidar?"
+      ],
+      fecho: [
+        "O prazer e o cuidado estão diretamente relacionados à maneira como nos relacionamos conosco e com o mundo. Muitas vezes, dedicamos tempo e energia ao cuidado com os outros, mas esquecemos de reconhecer nossas próprias necessidades e desejos. É importante perceber o que nos proporciona satisfação, o que merece nossa atenção e se estamos reservando espaço para aquilo que realmente nos faz bem.",
+        "Aqui, vale investigar se você não tem confundido prazer com recompensa, cuidado com obrigação e afeto com responsabilidade."
       ] },
 
     { tipo: "revisao", fase: "volta", id: "r6", ref: "aprendo", grupo: "volta", nomeGrupo: "Revisão", curto: "Aprendo",
@@ -410,27 +455,33 @@ window.PERCURSO = {
         "Quanto a sentimentos, existe algum deles que se destaque na sua lista? Reflita sobre isso."
       ],
       fecho: [
-        "As grandezas imensuráveis, como o universo, o cosmos, divindades, as paixões, têm muito a nos ensinar. Da mesma forma, as minúcias, as existências mínimas, as formigas, os ciscos e os vaga-lumes. Observe o que a comove e permita-se ser ensinada com maior frequência por essas vastas ou pequenas escalas do conhecimento e sensibilidade."
+        "As grandezas imensuráveis, como o cosmos, as divindades, as paixões, têm muito a nos ensinar. Da mesma forma, as existências mínimas, as formigas, os ciscos e os vaga-lumes. Observe o que a comove e permita-se ser ensinada com maior frequência por essas vastas ou pequenas escalas do conhecimento e sensibilidade. E, tão importante quanto isso, comece a se questionar sobre quem tem a oportunidade de transformar você."
       ] },
 
     { tipo: "revisao", fase: "volta", id: "r7", ref: "ensino", grupo: "volta", nomeGrupo: "Revisão", curto: "Aprende comigo",
       pergunta: "“Quem aprende comigo?”",
       intro: [
-        "Esta pergunta pode ser a mais fundamental de todas. Não porque evidencie sua sabedoria ou conhecimento, mas porque revela como você inspira e quem se interessa pelo que você tem a dizer. O tamanho desta lista, os sujeitos que a compõem, representam o tamanho do seu mundo. Quem são essas pessoas? Isso é de uma importância imensa. Nessa lista está implícito a quem ou que você se dedica de maneira mais intensa e interessada. Muitos preconceitos, limitações e dificuldades surgem ou se fundamentam aqui e estão diretamente relacionados a quem você está disposta a tornar maior, melhor e mais belo, e seu mundo tem precisamente esse tamanho. Tomemos, por exemplo, uma influenciadora feminista que alega que mulheres são as pessoas a quem ela se direciona exclusivamente. Isso evidencia que uma boa parte da conversa não está sendo feita, não é mesmo? Pois existem muitos outros atores na sociedade que também devem participar da discussão. Observar quem aprende conosco e o que temos ensinado ou compartilhado é de suma importância. Essa atenção revela nosso propósito e a que nos dedicamos. E isso, em última instância, é o sentido da vida, e é por isso que essa pergunta é tão vital."
+        "Esta talvez seja uma das perguntas mais importantes. Quem aprende com você? Quem se beneficia da sua experiência? Quem encontra em suas palavras, atitudes ou conhecimentos algum alento, amparo ou consolo?",
+        "Não pense apenas nas pessoas que a admiram, que concordam com você ou que procuram seus conselhos. Considere também aquelas que você provoca, questiona, estimula, desafia ou ajuda a enxergar outras perspectivas. Ensinar não é necessariamente transmitir conhecimentos; pode ser despertar uma curiosidade, ser um exemplo ou oferecer companhia genuína.",
+        "É importante observar quem não aparece nessa lista. Com quem você não estabelece diálogo? Existem grupos, realidades e perspectivas que permanecem fora do seu horizonte?",
+        "No fim, a questão não é quantas pessoas escutam você, mas que tipo de relação você estabelece com elas e o que acontece de significativo a partir desse encontro. Sua existência amplia as possibilidades de outras pessoas? Você contribui para que alguém pense, descubra, crie ou viva melhor?"
       ] },
 
     /* ───────────────────────── FECHAMENTO ───────────────────────── */
     { tipo: "leitura", fase: "fim", rotulo: "Então…", etiqueta: "Então…", titulo: "Terminemos de maneira radical",
       blocos: [
-        "Terminemos esse processo de maneira radical: a mensagem fundamental desse percurso que você experimentou é que, na verdade, é mais difícil estarmos verdadeiramente sozinhos do que imaginamos. Como vimos, como entendemos quem são os sujeitos de nossas relações determina nossa percepção. O vento, a lua, as estações do ano são também sujeitos.",
-        "Além disso, ampliar nosso discernimento em relação às pessoas com as quais interagimos, compreendendo que nossa vida é enriquecida por um número maior de sujeitos do que costumamos perceber, nos auxilia a enriquecer nossas relações, a fortalecer nossos laços em uma perspectiva renovada, a cultivar relacionamentos mais profundos e a consolidar nossas conexões em uma nova dimensão."
+        "Terminemos este percurso com uma constatação talvez radical: estar verdadeiramente sozinha é muito mais difícil do que costumamos imaginar. Ao longo dessa reflexão, fomos convidadas a alargar nosso olhar e reconhecer que nossos interlocutores não se limitam às pessoas. O vento, a lua, as estações do ano, as montanhas, o silêncio e tantas outras manifestações da existência também podem nos fazer companhia, provocar encantamentos e nos ensinar a viver.",
+        "A maneira como reconhecemos nossos interlocutores transforma a maneira como habitamos o mundo. Há muito mais presenças ao nosso redor do que nossos olhos, habituados à pressa e ao costume, conseguem perceber, algumas são evidentes; outras exigem disponibilidade, sensibilidade e um olhar menos condicionado para serem percebidas.",
+        "Ampliar essa percepção é também ampliar a própria experiência de existir, permitindo que o mundo nos atravesse, nos surpreenda e continue nos transformando.",
+        "Talvez o maior presente deste percurso seja compreender que não estamos cercadas apenas de coisas e acontecimentos, mas de possibilidades incessantes de encontro. A vida está continuamente nos oferecendo interlocutores; cabe a nós desenvolver a sensibilidade para reconhecê-los.",
+        "O mundo é muito mais habitado do que imaginamos. E talvez a solidão diminua não apenas quando alguém se aproxima de nós, mas também quando aprendemos a nos aproximar de tudo aquilo que existe."
       ] },
 
     { tipo: "leitura", fase: "fim", etiqueta: "Então…", titulo: "Não caia na falácia da solidão",
       blocos: [
-        "No entanto, lembremos que, mesmo quando você esteja a quilômetros de distância de qualquer ser humano, seja fisicamente ou emocionalmente, sua pele, a luz, o vento, as suas lembranças, os objetos, aqueles que partiram e aqueles que ainda estão por vir, tudo isso está presente, junto a você.",
-        "Não caia na falácia da solidão, que tanto repete e afirma que estamos muito sós, porque isso é a expressão do embrutecimento de nossa sensibilidade, não é expressão da realidade. A sua volta e dentro de você existem muitas e muitas formas de companhias, amizades e amores, basta apenas retomar sua atenção, não a deixar à mercê apenas das demandas exteriores. A partir dessa apropriação e orientação, é possível desfrutar uma forma de paraíso na terra ao entender que:",
-        { destaque: "as relações podem ser infinitas, basta fazer amizade com o universo." }
+        "No entanto, lembremos que, mesmo quando você está a quilômetros de distância de qualquer ser humano, seja física ou emocionalmente, sua pele, a luz, suas lembranças, os objetos, aqueles que partiram e aqueles que ainda estão por vir: tudo isso está presente junto a você.",
+        "Não caia na falácia da solidão, que tanto repete e afirma que estamos muito sós, pois isso é expressão do embrutecimento da nossa sensibilidade, não é a realidade. À sua volta e dentro de você existem muitas e muitas formas de companhia, amizade e amor. Basta reconquistar a própria atenção, sem permitir que ela seja constantemente desviada, absorvida e aprisionada. A partir dessa apropriação e orientação, é possível desfrutar de uma forma de paraíso na Terra, ao compreender que:",
+        { destaque: "As relações podem ser infinitas; basta fazer amizade com o universo." }
       ] },
 
     { tipo: "mapa", modo: "final", fase: "fim", rotulo: "O tamanho do seu mundo", etiqueta: "O seu mapa", titulo: "O tamanho do seu mundo",
@@ -461,7 +512,7 @@ window.PERCURSO = {
         "Boas perguntas são aquelas que desafiam o senso comum e estimulam o diálogo significativo. Elas são abertas e provocativas, permitindo que a pessoa explore suas ideias, opiniões e experiências de forma mais profunda. Boas perguntas podem ser surpreendentes, instigantes e ajudam a expandir o entendimento sobre um assunto. Algumas características das boas perguntas incluem:",
         { def: [
           ["Abrangência", "Elas são amplas o suficiente para abordar várias perspectivas e oferecer respostas diversificadas."],
-          ["Profundidade", "Elas levam as pessoas a pensarem mais além do óbvio, a analisarem questões subjacentes e a considerarem possíveis consequências."],
+          ["Profundidade", "Elas levam as pessoas a pensar além do óbvio, a analisar questões subjacentes e a considerar possíveis consequências."],
           ["Abertura", "Elas não têm respostas simples ou binárias, mas incentivam a reflexão e a exploração de diferentes nuances."],
           ["Relevância", "Elas estão relacionadas aos interesses, conhecimentos e experiências do interlocutor."],
           ["Encorajamento", "Elas estimulam a expressão autêntica e genuína, encorajando as pessoas a compartilharem suas ideias e perspectivas sem medo de julgamentos."],
@@ -480,9 +531,9 @@ window.PERCURSO = {
 
     { tipo: "encerramento", fase: "fim", rotulo: "Finalização", etiqueta: "Finalização", titulo: "Finalização",
       paragrafos: [
-        "Chegamos ao fim da nossa jornada, e espero que você tenha tido momentos significativos para reflexão e redefinição de sua relação com o mundo!!!",
-        "Desejo que você tenha vislumbrado a oportunidade de expandir suas relações e formas de vínculo. No seu trabalho, torço para que você possa aplicar esse processo para incentivar as pessoas a se tornarem mais conscientes, e, como profissional, que colha frutos valiosos a partir disso.",
-        "Muito obrigada pela confiança! Toda alegria do mundo para você!"
+        "Chegamos ao fim da nossa jornada, e espero que tenha sido significativo para você.",
+        "Desejo que você tenha vislumbrado novas possibilidades de reconhecer e expandir suas relações, formas de vínculo e aproveitar a riqueza que a vida nos oferece. No seu trabalho, torço para que possa levar adiante essas reflexões, incentivando outras pessoas a ampliarem seus horizontes e suas possibilidades de existência. E que, como profissional, você também colha frutos valiosos e encontre satisfação nesse processo.",
+        "Muito obrigada pela confiança e por compartilhar comigo esta jornada! Que não lhe faltem motivos para fazer amizade com o universo. Toda a alegria do mundo para você!"
       ],
       assinatura: "Até breve!",
       /* 🔗 O FUNIL: o percurso (gratuito) é o chamariz da OFICINA (online, 2 h, até 10 pessoas, R$ 50). Aponta pra hotpage /mapeamento/.
