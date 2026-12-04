@@ -682,7 +682,7 @@ document.documentElement.classList.add('js');
    ⚠️ Cole a URL /exec aqui E lá (há teste que reprova se as duas forem diferentes).
    Enquanto estiver VAZIA, o envio abre o WhatsApp da Elaine com a mensagem pronta (o contato não se perde). */
 (function(){
-  var FORM_ENDPOINT = '';   /* ← URL /exec do Apps Script (Google Sheets). VAZIA = cai no WhatsApp */
+  var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxt9BWnWXqWM4mM-p4wMJIV1jLuFJWlLaoexGsVrMyAiOZ63zWyhedJdtCMHk8jg3rPSg/exec';   /* ← URL /exec do Apps Script (Google Sheets). VAZIA = cai no WhatsApp */
   var WHATS = '5516991595707';
 
   var form = document.getElementById('listaForm'), btn = form.querySelector('.enviar'), erro = document.getElementById('f-erro');

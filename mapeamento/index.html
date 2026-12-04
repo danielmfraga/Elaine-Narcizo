@@ -654,7 +654,7 @@ document.documentElement.classList.add('js');
    function resposta_(t){ return ContentService.createTextOutput(t).setMimeType(ContentService.MimeType.TEXT); }
    ───────────────────────────────────────────────────────────────────────────── */
 (function(){
-  var FORM_ENDPOINT = '';   /* ← URL /exec do Apps Script (Google Sheets). VAZIA = cai no WhatsApp */
+  var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxt9BWnWXqWM4mM-p4wMJIV1jLuFJWlLaoexGsVrMyAiOZ63zWyhedJdtCMHk8jg3rPSg/exec';   /* ← URL /exec do Apps Script (Google Sheets). VAZIA = cai no WhatsApp */
   var WHATS = '5516991595707';
 
   var form = document.getElementById('listaForm'), btn = form.querySelector('.enviar'), erro = document.getElementById('f-erro');
