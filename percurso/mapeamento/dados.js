@@ -16,7 +16,8 @@
      · "engôdo" → "engodo" · "a dependência" → "à dependência" · "realidadeo tempo" → "realidade o tempo"
      · "vaga- lumes" → "vaga-lumes" · "são as pessoas as que ela se direciona" → "são as pessoas a quem ela se direciona"
      · "es e a gente" → "e a gente" e "por aqu" → "por aqui" (poema; quebras de verso inferidas da diagramação)
-   ❓ A CONFIRMAR COM A ELAINE: (1) a lista "Para quem eu peço ajuda?" repete "seus sonhos"
+   ✅ RESPONDIDO PELA ELAINE (dez/2026): "seus sonhos" aparece DUAS vezes de propósito (itens 4 e 10, como no PDF) e "disbicando" é intencional — manter os dois.
+   ❓ A CONFIRMAR COM A ELAINE: (1) [resolvido acima] a lista "Para quem eu peço ajuda?" repete "seus sonhos"
      (itens 4 e 10) — aqui ficou uma vez só; (2) "disbicando" no poema; (3) o parágrafo
      "além disso, ampliar nosso discernimento…" aparece DUAS vezes seguidas na virada
      de página — aqui entrou uma vez; (4) o PDF trata o leitor no feminino ("segura",
@@ -424,7 +425,7 @@ window.PERCURSO = {
       pergunta: "“Para quem eu peço ajuda?”",
       reflexoes: [
         "Para a poesia?", "Para a música?", "Para a respiração?", "Para os seus sonhos?", "Para sua coragem?",
-        "Para os livros?", "Para sua intuição?", "Para sua imaginação?", "Para sua história de vida?"
+        "Para os livros?", "Para sua intuição?", "Para sua imaginação?", "Para sua história de vida?", "Para os seus sonhos?"
       ],
       fecho: [
         "O quanto nos sentimos à vontade para buscar apoio e o quanto nos sentimos acolhidos e seguros influenciam diretamente nosso nível de vulnerabilidade e o grau de exposição que experimentamos. Isso, por sua vez, afeta significativamente o quão dispostos estamos a nos arriscarmos e a explorarmos novas situações. Em muitos casos, as pessoas acreditam que têm uma rede de apoio muito limitada, pois sua percepção do mundo as restringe a poucas pessoas, normalmente amigos confiáveis ou familiares. No entanto, é importante destacar que, embora em certos momentos dependamos completamente de outras pessoas, essa não é a realidade o tempo todo, e muitas vezes não nos damos conta disso. O mundo, para além dos seres humanos, apesar de suas adversidades, é também um lugar generoso que oferece diversas formas de apoio, sustentação e acolhimento. Essa é uma oportunidade para reconhecer e aproveitar essas possibilidades."
