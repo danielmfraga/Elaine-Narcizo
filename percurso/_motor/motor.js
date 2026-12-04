@@ -139,9 +139,30 @@
     salvar(true);
     desenhar();
     if (!semRolar) window.scrollTo(0, 0);
+    if (MARCOS[estado.i]) conta(MARCOS[estado.i]);
   }
   function proximo() { ir(estado.i + 1); }
   function anterior() { ir(estado.i - 1); }
+
+  /* ---------- métricas (dez/2026) -------------------------------------------
+     🔒 Só CONTA que alguém chegou a um marco (começou, cada exercício, síntese, terminou, baixou) — NUNCA
+     o que a pessoa escreveu: nenhuma resposta sai do aparelho. window.metrica vem de /assets/metricas.js
+     (só manda no site de verdade, nunca embutido). 1× por marco por visita. Numerados na ordem pra o
+     painel do Umami listar o funil em sequência: "Ponte 2 · exercício 01". Mesma lógica do motor-passos.js. */
+  var MARCOS = {}, contados = {};
+  (function () {
+    var n = 0;
+    passos.forEach(function (p, i) {
+      var r = i === 1 ? "começou" : p.tipo === "exCapa" ? "exercício " + P.exercicios[p.ex].numero
+        : p.tipo === "sintese" ? "síntese" : p.tipo === "encerramento" ? "terminou" : null;
+      if (r) MARCOS[i] = P.nome + " " + (++n) + " · " + r;
+    });
+  })();
+  function conta(nome) {
+    if (SO_CAPA || contados[nome] || typeof window.metrica !== "function") return;
+    contados[nome] = 1;
+    try { window.metrica(nome); } catch (e) {}
+  }
 
   /* ---------- progresso --------------------------------------------------- */
   function preenchidas() {
@@ -643,6 +664,7 @@
   }
 
   function baixar() {
+    conta(P.nome + " · baixou o material");
     var txt = montarTexto();
     try {
       var blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
@@ -662,6 +684,7 @@
   }
 
   function imprimir() {
+    conta(P.nome + " · imprimiu");
     var alvo = document.getElementById("pcPrint");
     if (alvo) alvo.remove();
     var box = h("div", { id: "pcPrint", class: "pc-print" },

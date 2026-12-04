@@ -293,6 +293,7 @@ footer a:hover{ opacity:1; text-decoration:underline; }
 .menu a.mi{ font-size:min(clamp(1.9rem,7.5vw,4rem), 5.3svh); padding:clamp(5px,1.1svh,16px) 0; }
 .menu .mfoot{ margin-top:clamp(14px,3svh,40px); }
 </style>
+<script src="/assets/metricas.js?v=1"></script>
 </head>
 <body>
 
@@ -350,6 +351,7 @@ footer a:hover{ opacity:1; text-decoration:underline; }
     <a href="/cartas-entre-homens/v2.html">Cartas entre Homens</a>
     <a href="https://www.youtube.com/@elainenarc" target="_blank" rel="noopener">YouTube</a>
     <a href="https://api.whatsapp.com/send?phone=5516991595707" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="/privacidade/">Privacidade</a>
   </div>
 </div>
 
@@ -479,7 +481,7 @@ footer a:hover{ opacity:1; text-decoration:underline; }
   </section>
 
   <!-- ═══════ CTA 2: A LISTA DE ESPERA ═══════ -->
-  <section class="sec lista" id="lista" aria-labelledby="t-lista">
+  <section class="sec lista" id="lista" aria-labelledby="t-lista" data-metrica-vista="mapeamento · viu a lista de espera">
     <div class="in">
       <p class="rot">Lista de espera</p>
       <h2 id="t-lista">Quer ser avisada(o) quando abrir uma turma?</h2>
@@ -512,7 +514,7 @@ footer a:hover{ opacity:1; text-decoration:underline; }
             <label for="f-msg">Quer contar mais? <span class="op">(opcional)</span></label>
             <textarea id="f-msg" name="mensagem" rows="3" maxlength="600"></textarea>
           </div>
-          <label class="consente"><input type="checkbox" name="aceite" required /><span>Concordo em ser contactada(o) sobre a oficina. Usamos estes dados só para isso.</span></label>
+          <label class="consente"><input type="checkbox" name="aceite" required /><span>Concordo em ser contactada(o) sobre a oficina. Usamos estes dados só para isso. <a href="/privacidade/" target="_blank" rel="noopener">Privacidade</a></span></label>
           <!-- campo-isca: gente de verdade não vê nem preenche; robô preenche -->
           <div class="isca" aria-hidden="true"><label>Não preencha <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
           <input type="hidden" name="origem" id="f-origem" />
@@ -667,6 +669,8 @@ document.documentElement.classList.add('js');
     var f = document.getElementById('feito'); f.hidden = false; f.focus({ preventScroll:true });
     f.scrollIntoView({ behavior:'smooth', block:'center' });
   }
+  /* métrica (assets/metricas.js): só o rótulo da escolha fixa de interesse — NUNCA nome, e-mail ou mensagem */
+  function conta(via){ if(window.metrica) metrica('lista de espera · mapeamento', { via: via, interesse: form.interesse.value || 'não marcou' }); }
   function falhou(msg){ erro.textContent = msg; erro.hidden = false; btn.disabled = false; btn.textContent = 'Entrar na lista de espera'; }
 
   form.addEventListener('submit', function(e){
@@ -684,10 +688,11 @@ document.documentElement.classList.add('js');
       var msg = 'Olá! Quero entrar na lista de espera da oficina Mapeamento das relações. Meu nome é ' + nome + '.' + it + (form.mensagem.value.trim() ? ' ' + form.mensagem.value.trim() : '');
       window.open('https://api.whatsapp.com/send?phone=' + WHATS + '&text=' + encodeURIComponent(msg), '_blank', 'noopener');
       feito('Quase lá!', 'Abrimos o WhatsApp com a mensagem pronta — é só enviar para entrar na lista.');
+      conta('whatsapp');
       return;
     }
     fetch(FORM_ENDPOINT, { method:'POST', mode:'no-cors', body:new FormData(form) })
-      .then(function(){ feito('Pronto! Você está na lista.', 'Avisamos quando abrir uma nova turma. Enquanto isso, que tal começar pelo percurso?'); })
+      .then(function(){ feito('Pronto! Você está na lista.', 'Avisamos quando abrir uma nova turma. Enquanto isso, que tal começar pelo percurso?'); conta('planilha'); })
       .catch(function(){ falhou('Não consegui enviar agora. Pode tentar de novo? Se preferir, chame no WhatsApp: (16) 99159-5707.'); });
   });
 })();

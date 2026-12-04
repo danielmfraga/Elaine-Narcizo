@@ -164,6 +164,7 @@ footer a:hover{ opacity:1; text-decoration:underline; }
 .menu a.mi{ font-size:min(clamp(1.9rem,7.5vw,4rem), 5.3svh); padding:clamp(5px,1.1svh,16px) 0; }
 .menu .mfoot{ margin-top:clamp(14px,3svh,40px); }
 </style>
+<script src="/assets/metricas.js?v=1"></script>
 </head>
 <body>
 
@@ -221,6 +222,7 @@ footer a:hover{ opacity:1; text-decoration:underline; }
     <a href="/cartas-entre-homens/v2.html">Cartas entre Homens</a>
     <a href="https://www.youtube.com/@elainenarc" target="_blank" rel="noopener">YouTube</a>
     <a href="https://api.whatsapp.com/send?phone=5516991595707" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="/privacidade/">Privacidade</a>
   </div>
 </div>
 
@@ -351,7 +353,7 @@ document.documentElement.classList.add('js');
     btn.disabled=true; btn.textContent='Enviando…';
     if(!FORM_ENDPOINT){ setTimeout(mostraFeito, 600); return; }   /* sem endpoint: só o visual */
     fetch(FORM_ENDPOINT,{ method:'POST', mode:'no-cors', body:new FormData(form) })
-      .then(mostraFeito)
+      .then(function(){ mostraFeito(); if(window.metrica) metrica('Para empresas · pedido enviado'); })   /* métrica: só o rótulo, nunca o que foi digitado */
       .catch(function(){
         btn.disabled=false; btn.textContent='Enviar pedido';
         alert('Não consegui enviar agora. Pode tentar de novo? Se preferir, chame no WhatsApp: (16) 99159-5707.');

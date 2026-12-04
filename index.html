@@ -1911,6 +1911,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
 .menu a.mi{ font-size:min(clamp(1.9rem,7.5vw,4rem), 5.3svh); padding:clamp(5px,1.1svh,16px) 0; }
 .menu .mfoot{ margin-top:clamp(14px,3svh,40px); }
 </style>
+<script src="/assets/metricas.js?v=1"></script>
 </head>
 <body>
 
@@ -1974,6 +1975,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
     <a href="/cartas-entre-homens/v2.html">Cartas entre Homens</a>
     <a href="https://www.youtube.com/@elainenarc" target="_blank" rel="noopener">YouTube</a>
     <a href="https://api.whatsapp.com/send?phone=5516991595707" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="/privacidade/">Privacidade</a>
   </div>
 </div>
 
@@ -2029,7 +2031,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
   <!-- ══ QUEM SOU EU — o "Who are we?" da referência ══ -->
   <!-- `pin`: esta lâmina prende quando o FIM dela chega na tela, e a Rádio
        sobe por cima com a mesma transição da capa (ver receita em .pin) -->
-  <div class="sheet w pin" id="quem">
+  <div class="sheet w pin" id="quem" data-metrica-vista="home 01 · Quem sou eu">
     <div class="wrap">
       <span class="idx r" style="--r:0">[01] — Quem sou eu</span>
 
@@ -2106,7 +2108,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
        que fica fora do parallax interno — tem 20px de sobra de altura e o
        efeito pede ~68px; ligar exigiria devolver os 14vh e mexer no
        enquadramento já aprovado. -->
-  <section class="sheet w s-radio pin" id="radio" data-static="1">
+  <section class="sheet w s-radio pin" id="radio" data-static="1" data-metrica-vista="home 02 · Rádio Tinhosa">
     <!-- ⚠️ O <video> é filho DIRETO da seção, sem wrapper — igual ao original.
          Qualquer elemento intermediário com `transform` (mesmo scale(1))
          força o vídeo a ser rasterizado na textura do ancestral e o Safari
@@ -2199,7 +2201,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
        transição das outras. Layout vem da hero da /repertorios-sensiveis:
        bola no topo-direito + título grande + subtítulo. Só a capa por
        enquanto — o conteúdo da seção vem depois. -->
-  <div class="sheet s-form" id="formacoes">
+  <div class="sheet s-form" id="formacoes" data-metrica-vista="home 03 · Formações">
     <span class="stamp" aria-hidden="true"></span>
     <div class="wrap">
       <!-- só o número: a palavra "Formações" já vem logo abaixo, no título -->
@@ -2268,7 +2270,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
        `height` + `margin-bottom` de mesmo valor ⇒ ocupa zero no fluxo. -->
   <div class="mq-proxy" data-proxy aria-hidden="true"></div>
 
-  <section class="cover c-bilhe" id="cartaz">
+  <section class="cover c-bilhe" id="cartaz" data-metrica-vista="home 04 · Bilheteria">
     <div class="wrap" style="gap:12px">
       <h2 class="giant r" style="--r:0">Bilheteria</h2>
       <p class="lead r" style="--r:1">Experiências participativas.</p>
@@ -2368,7 +2370,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
        (view-timeline no proprio bloco + html.sdt como porteiro). Sem suporte,
        os 2 cartazes EMPILHAM na vertical (fallback no CSS).
        ⚠️ CARTAZ 02 e PLACEHOLDER — Daniel vai fornecer o conteudo. -->
-  <div class="percursos-scene" id="vivona">
+  <div class="percursos-scene" id="vivona" data-metrica-vista="home 05 · Escola Vivona">
     <div class="perc-timer" aria-hidden="true"></div>
     <section class="perc-pin" id="percursos">
       <div class="perc-track">
@@ -2578,7 +2580,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
        ✅ ago/2026: os 15 textos que faltavam foram migrados de uma vez
        (Daniel mandou os .txt copiados do Medium) — cada card já aponta
        pro /blog/<slug>/ dele. Nada mais aponta pro Medium daqui. -->
-  <div class="sheet w s-textos" id="reflexoes">
+  <div class="sheet w s-textos" id="reflexoes" data-metrica-vista="home 06 · Biblioteca Tinhosa">
     <div class="wrap">
       <h2 class="txt-title r in-io" style="--r:0">Biblioteca <em>Tinhosa</em></h2>
       <p class="txt-lede r in-io" style="--r:1">Textos sobre tempo, descanso e autonomia — publicados a cada duas semanas.</p>
@@ -2649,7 +2651,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
   <!-- ══ CONECTAR (capa presa · lima) — o "Let's connect" ══ -->
   <!-- fundo saiu do `.y` (amarelo da casa) pro `.lm` (lima) a pedido do
        Daniel — a mesma cor da capa da Bilheteria. -->
-  <section class="cover c-cta lm" id="conectar">
+  <section class="cover c-cta lm" id="conectar" data-metrica-vista="home 07 · Conectar">
     <span class="idx r" style="--r:0">[06] — Conectar</span>
     <h2 class="giant split r" style="--r:1">Vamos <em>conversar</em>?</h2>
     <p class="lead r" style="--r:2">Para nós, fazer acontecer também é isso: colocar conhecimento e experiência a serviço de ideias que tragam alegria, coragem e beleza. Vamos conversar?</p>
@@ -2661,7 +2663,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
 
   <!-- ══ FOOTER (endereço · contato · nav · fechamento) ══ -->
   <!-- id novo: é o destino do item 06 "Informações gerais" do menu -->
-  <footer class="sheet k ftr" id="informacoes">
+  <footer class="sheet k ftr" id="informacoes" data-metrica-vista="home 08 · fim da página">
     <div class="wrap">
       <div class="grid">
         <div>
@@ -3667,7 +3669,7 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
     submit.disabled=true; submit.textContent='Enviando…';
     if(!FORM_ENDPOINT){ showDone(); return; }                     /* sem endpoint ainda: só o visual */
     fetch(FORM_ENDPOINT,{ method:'POST', mode:'no-cors', body:new FormData(form) })
-      .then(showDone)
+      .then(function(){ showDone(); if(window.metrica) metrica('Vivona · quero ser avisada'); })   /* métrica: só o rótulo, nunca o que foi digitado */
       .catch(function(){ submit.disabled=false; submit.textContent='Quero ser avisada'; alert('Não consegui enviar agora. Pode tentar de novo?'); });
   });
 })();
