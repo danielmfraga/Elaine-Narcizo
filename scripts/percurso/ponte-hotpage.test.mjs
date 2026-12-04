@@ -41,7 +41,9 @@ test('hotpage PONTE: só os fatos combinados (R$ 50, 2 h, até 10, online) e nad
   const v = visivel(hot);
   for (const f of ['R$ 50', '2 horas', 'até 10', 'Online', 'folhas em branco e caneta ou lápis', 'Não há restrição de público e idade']) assert.ok(v.includes(f), `faltou: ${f}`);
   assert.ok(!/(PIX|Pix|cartão de crédito|boleto|Zoom|Google Meet|certificado)/.test(v), 'cita pagamento/plataforma/certificado não combinados');
-  assert.ok(!/Mapeamento|mapeamento/.test(v), 'sobrou texto do Mapeamento no que a pessoa vê');
+  // só o CONTEÚDO da página (<main>): o menu do site lista os percursos de propósito, inclusive o Mapeamento
+  const conteudo = visivel(hot.slice(hot.indexOf('<main>'), hot.indexOf('</main>')));
+  assert.ok(!/Mapeamento|mapeamento/.test(conteudo), 'sobrou texto do Mapeamento (o molde) no conteúdo da página');
 });
 test('hotpage PONTE: a capa usa o vídeo e o pôster da PONTE', () => {
   assert.match(hot, /<video class="hero-video"[^>]*poster="\/assets\/video\/ponte-capa\.jpg"/);
