@@ -615,13 +615,17 @@ document.documentElement.classList.add('js');
    mode:'no-cors' = a linha entra na planilha, mas o navegador não lê a resposta; por isso o
    "pronto" é otimista (só falha se a rede cair). Planilha PRIVADA: o público só fala com o script.
 
-   ───────── CÓDIGO DO APPS SCRIPT (crie uma planilha "Oficina Mapeamento — lista de espera":
-   Extensões → Apps Script, cole, depois Implantar → App da Web → executar como EU, acesso
-   "Qualquer pessoa"; copie a URL /exec pra cá). 🔑 Mexeu no script? "Implantar → Nova versão":
-   só salvar no editor NÃO publica. Em appsscript.json use o escopo estreito
-   "https://www.googleapis.com/auth/spreadsheets.currentonly". ─────────
+   ───────── CÓDIGO DO APPS SCRIPT — UMA planilha pras DUAS hotpages (dez/2026), UMA ABA por oficina ─────────
+   Crie a planilha "Listas de espera — oficinas": Extensões → Apps Script, cole, depois Implantar → App da
+   Web → executar como EU, acesso "Qualquer pessoa"; copie a URL /exec pra cá E pra /ponte/index.html
+   (mesma URL nas duas — há teste). As abas "Mapeamento" e "PONTE" nascem sozinhas na 1ª inscrição de
+   cada página. 🔑 Mexeu no script? "Implantar → Gerenciar implantações → editar → Nova versão": só salvar
+   no editor NÃO publica. Em appsscript.json use o escopo estreito
+   "https://www.googleapis.com/auth/spreadsheets.currentonly".
+   🛡️ t_() grava TEXTO PURO: o que começa com = + - @ ganha um apóstrofo (senão a planilha executaria
+   como fórmula — dá pra vazar dados quando alguém abre a planilha). ─────────
 
-   var ABA = 'Lista de espera';
+   var ABAS = { '/mapeamento/': 'Mapeamento', '/ponte/': 'PONTE' };   // página do site → aba da planilha
    var COLUNAS = ['Data/hora','Nome','E-mail','WhatsApp','Interesse','Mensagem','Origem','Página'];
 
    function doPost(e) {
@@ -630,15 +634,16 @@ document.documentElement.classList.add('js');
      var lock = LockService.getScriptLock();
      lock.waitLock(20000);
      try {
-       aba_().appendRow([new Date(), p.nome||'', p.email||'', p.whatsapp||'',
-                         p.interesse||'', p.mensagem||'', p.origem||'', p.pagina||'']);
+       aba_(ABAS[p.pagina] || 'Outras páginas').appendRow([new Date(), t_(p.nome), t_(p.email), t_(p.whatsapp),
+                         t_(p.interesse), t_(p.mensagem), t_(p.origem), t_(p.pagina)]);
      } finally { lock.releaseLock(); }
      return resposta_('ok');
    }
-   function doGet(){ return resposta_('Lista no ar.'); }
-   function aba_() {
+   function doGet(){ return resposta_('Listas de espera no ar.'); }
+   function t_(v){ v = String(v == null ? '' : v).slice(0, 1000); return /^[=+\-@]/.test(v) ? "'" + v : v; }
+   function aba_(nome) {
      var ss = SpreadsheetApp.getActiveSpreadsheet();
-     var sh = ss.getSheetByName(ABA) || ss.insertSheet(ABA);
+     var sh = ss.getSheetByName(nome) || ss.insertSheet(nome);
      if (sh.getLastRow() === 0) {
        sh.appendRow(COLUNAS);
        sh.getRange(1,1,1,COLUNAS.length).setFontWeight('bold');
