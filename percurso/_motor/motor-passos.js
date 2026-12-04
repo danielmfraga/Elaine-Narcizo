@@ -602,8 +602,11 @@
       });
     });
     document.body.appendChild(box);
+    /* A caixa fica ESCONDIDA na tela (.pc-print{display:none}) e só aparece no papel. Não remover por timer: no
+       iPhone o window.print() não espera a impressão, e a caixa sumia antes de entrar na cópia (saía sem as respostas).
+       Sai quando a impressão termina (afterprint) — ou na próxima impressão (a limpeza no começo desta função). */
+    addEventListener("afterprint", function () { box.remove(); }, { once: true });
     window.print();
-    setTimeout(function () { box.remove(); }, 800);
   }
 
   /* ---------- desenhar ---------------------------------------------------- */
