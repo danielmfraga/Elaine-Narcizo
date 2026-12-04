@@ -463,6 +463,25 @@ html.sdt .mq-esq{
    iframe preenche o cartaz inteiro. Padrão pros próximos percursos. */
 .perc-card-frame{ padding:0; background:var(--ink); position:relative; overflow:hidden; }
 .perc-card-frame iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; display:block; }
+/* 🃏 DOIS PERCURSOS NO MESMO CARTAZ (dez/2026, pedido do Daniel): metade de cima o MAPEAMENTO, metade de
+   baixo a PONTE — dois cards clicáveis. Cada um embute a capa OFICIAL do percurso (?capa=1, fonte única);
+   em meia altura a capa se ajusta sozinha (ver "CAPA EM TELA BAIXA" no percurso.css).
+   🔑 O card INTEIRO é um link: o <a> fica por cima do iframe e o iframe é `inert` (não recebe toque nem
+   foco). Clicar em qualquer lugar abre o percurso, e o gesto de ROLAR passa direto pra home — o iframe
+   não consegue mais prender a pessoa no cartaz (o medo antigo do overscroll dentro do iframe).
+   📐 O padding de cima (62px + 8) é a altura do cabeçalho fixo do site, que fica POR CIMA do cartaz:
+   sem ele o topo do card do Mapeamento sumia atrás do cabeçalho. */
+.perc-card.perc-card-duo{
+  display:grid; grid-template-rows:minmax(0,1fr) minmax(0,1fr); grid-template-columns:minmax(0,1fr); gap:10px;
+  justify-content:stretch;   /* o .perc-card centraliza (justify-content:center) — numa grade isso encolhia a coluna a 0px */
+  padding:70px 10px 10px; background:var(--paper); text-align:left;
+  align-items:stretch; justify-items:stretch;
+}
+.perc-duo-item{ position:relative; overflow:hidden; min-height:0; background:var(--ink); border-radius:var(--radius); }
+.perc-card-duo .perc-duo-item iframe{ pointer-events:none; }
+.perc-duo-link{ position:absolute; inset:0; z-index:2; border-radius:inherit; }
+.perc-duo-link:focus-visible{ outline:3px solid var(--amarelo); outline-offset:-6px; }
+@media (hover:hover){ .perc-duo-item{ transition:transform .3s var(--ease); } .perc-duo-item:hover{ transform:scale(.99); } }
 
 /* COM suporte a scroll-driven: pina + desliza na horizontal.
    🔑 Padrão comprovado do arquivo (o MESMO da subida lenta da Rádio e das
@@ -2522,9 +2541,19 @@ html.lenta #formacoes{ margin-top:var(--pista,0px); }
              ⚠️ NUNCA pôr overscroll-behavior:contain dentro dessa página em
              modo capa — travaria a rolagem da home e prenderia a pessoa aqui
              (a cena desliza POR SCROLL). Ver percurso.css. -->
-        <article class="perc-card perc-card-frame">
-          <iframe src="/percurso/ponte/?capa=1&v=6" title="Percurso Ponte"
-            loading="lazy" scrolling="no" allow="autoplay"></iframe>
+        <!-- dez/2026: o cartaz 02 agora traz DOIS percursos — MAPEAMENTO em cima, PONTE embaixo —
+             cada um num card inteiro clicável (ver CSS "DOIS PERCURSOS NO MESMO CARTAZ"). -->
+        <article class="perc-card perc-card-frame perc-card-duo" aria-label="Percursos">
+          <div class="perc-duo-item">
+            <iframe src="/percurso/mapeamento/?capa=1&v=7" title="Capa do percurso Mapeamento"
+              loading="lazy" scrolling="no" inert tabindex="-1"></iframe>
+            <a class="perc-duo-link" href="/percurso/mapeamento/" aria-label="Percurso Mapeamento — um percurso sobre as suas relações. Abrir"></a>
+          </div>
+          <div class="perc-duo-item">
+            <iframe src="/percurso/ponte/?capa=1&v=7" title="Capa do percurso Ponte"
+              loading="lazy" scrolling="no" allow="autoplay" inert tabindex="-1"></iframe>
+            <a class="perc-duo-link" href="/percurso/ponte/" aria-label="Percurso Ponte — percurso para elaboração de projetos de vida. Abrir"></a>
+          </div>
         </article>
       </div>
     </section>

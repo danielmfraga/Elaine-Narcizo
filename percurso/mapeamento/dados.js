@@ -30,7 +30,7 @@
    🟢 VERSÃO 1.0 (dez/2026) — CORREÇÕES DA ELAINE APLICADAS (docx "correciones - mapeamento"): 35 trechos,
      com o texto novo copiado do documento dela (nunca redigitado). Telas continuam as MESMAS 60, na mesma
      ordem, e `versao` continua 1: quem está no meio do percurso não perde nada nem cai em outra tela.
-     Interpretações minhas — CONFIRMAR COM ELA:
+     Interpretações minhas — ✅ CONFIRMADAS pelo Daniel em 04/dez/2026 (ficam como estão):
        (a) "A chuva, o verão, o silêncio": o texto que ela pediu entrou ANTES das perguntas; a pergunta da luz
            foi reescrita e as 7 perguntas novas entraram DEPOIS das antigas (as antigas foram mantidas);
        (b) revisão "4 horas": as 13 perguntas novas foram ACRESCENTADAS às 5 que já existiam (agora são 18);

@@ -195,6 +195,20 @@ html.so-capa .pc-capa-sair{ display:none; }   /* dentro do cartaz não há "sair
   text-transform:uppercase; letter-spacing:.08em; opacity:.75;
 }
 .pc-capa-cred{ margin-top:6px; font-size:.85rem; opacity:.7; }
+/* 📏 CAPA EM TELA BAIXA (dez/2026). Vale pra QUALQUER janela baixa — celular deitado e o cartaz da home,
+   onde cada capa ocupa MEIA altura (Mapeamento em cima, PONTE embaixo). NÃO é um "modo cartaz": é a
+   mesma capa, que encolhe pela altura (svh) quando falta espaço — então a embutida continua idêntica
+   à avulsa no mesmo tamanho (a regra do bloco html.so-capa lá em cima segue valendo).
+   Sem isso, num cartaz de ~400px o botão e o rodapé da capa ficavam cortados. */
+@media (max-height:560px){
+  .pc-capa-in{ padding-bottom:clamp(14px,5svh,40px); }
+  .pc-capa-t{ font-size:min(clamp(3.4rem,20vw,7rem),17svh); margin:2px 0 0; }
+  .pc-capa-sub{ font-size:.95rem; }
+  .pc-capa-ch{ margin-top:8px; font-size:min(clamp(1.05rem,4.6vw,1.35rem),4.6svh); }
+  .pc-capa-acoes{ margin-top:12px; }
+  .pc-capa-meta{ margin-top:10px; }
+  .pc-capa-cred{ display:none; }
+}
 
 /* ─── capa de exercício ─────────────────────────────────────────────────── */
 .pc-excapa{ background:var(--c); color:var(--white); }

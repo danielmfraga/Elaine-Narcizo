@@ -40,6 +40,13 @@
 .pc-capa-clara .pc-b-vazio{ color:var(--mute); border-color:var(--line); }
 .pc-capa-clara .pc-capa-meta{ opacity:1; color:var(--mute); }
 .pc-capa-clara .pc-capa-cred{ opacity:1; color:var(--mute); }
+/* 📏 capa clara em tela baixa (ver "CAPA EM TELA BAIXA" no percurso.css): o padding de 70–120px e o título
+   de até 6.8rem não cabem em meia tela */
+@media (max-height:560px){
+  .pc-capa-clara .pc-capa-in{ padding-top:clamp(12px,4svh,32px); padding-bottom:clamp(12px,4svh,32px); }
+  .pc-capa-clara .pc-capa-t{ font-size:min(clamp(3.4rem,18vw,6.8rem),16svh); margin:4px 0 2px; }
+  .pc-capa-clara .pc-capa-ch{ margin-top:8px; }
+}
 
 /* ─── cores por fase: texto sobre a cor e cor de destaque legível sobre o creme ─── */
 .pc-pagina .pc-b-cheio, .pc-secao .pc-b-cheio{ color:var(--sobre,#fff); }
