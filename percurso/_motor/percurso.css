@@ -195,6 +195,9 @@ html.so-capa .pc-capa-sair{ display:none; }   /* dentro do cartaz não há "sair
   text-transform:uppercase; letter-spacing:.08em; opacity:.75;
 }
 .pc-capa-cred{ margin-top:6px; font-size:.85rem; opacity:.7; }
+/* convite no fim do percurso (pra hotpage da oficina) — vale pros dois motores (dez/2026; era só do passos.css) */
+.pc-convite{ margin-top:32px; padding:22px; border-radius:18px; background:color-mix(in srgb, var(--c) 16%, var(--white)); border:1.5px solid var(--c); }
+.pc-convite h3{ font-family:var(--disp); font-weight:800; font-size:1.2rem; margin-bottom:8px; }
 /* 📏 CAPA EM TELA BAIXA (dez/2026). Vale pra QUALQUER janela baixa — celular deitado e o cartaz da home,
    onde cada capa ocupa MEIA altura (Mapeamento em cima, PONTE embaixo). NÃO é um "modo cartaz": é a
    mesma capa, que encolhe pela altura (svh) quando falta espaço — então a embutida continua idêntica

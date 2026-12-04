@@ -395,7 +395,16 @@ window.PERCURSO = {
       "No seu trabalho, desejo que consiga estabelecer processos significativos nos quais as pessoas possam reconhecer sua própria inteligência, capacidade e coragem.",
       "Agradeço sinceramente por ter participado desta jornada — é uma honra poder fazer isso junto com você. Até a próxima, e que, até lá, os dias sejam repletos de sentido e cores! Um caloroso abraço!"
     ],
-    assinatura: "Com carinho, Elaine Narcizo."
+    assinatura: "Com carinho, Elaine Narcizo.",
+    /* 🔗 O FUNIL (dez/2026): o percurso (gratuito) é o chamariz da OFICINA PONTE (online, 2 h, até 10 pessoas,
+       R$ 50 — mesmo formato do Mapeamento, decisão do Daniel). Aponta pra hotpage /ponte/. Datas e pagamento
+       NÃO entram aqui (a lista de espera cuida). */
+    convite: {
+      titulo: "Quer fazer isso com outras pessoas?",
+      texto: "A oficina PONTE leva esta metodologia para um encontro online de 2 horas, em um grupo de até 10 pessoas — para você, ou para levar ao seu trabalho com pessoas e grupos. R$ 50,00 por participante.",
+      rotulo: "Conhecer a oficina",
+      href: "/ponte/"
+    }
   },
 
   /* ---- Apêndice: conduzir com outras pessoas ------------------------------ */

@@ -514,7 +514,12 @@
         h("div", { class: "pc-levar-b" },
           h("button", { class: "pc-b pc-b-cheio", type: "button", onClick: baixar }, "Baixar meu material"),
           h("button", { class: "pc-b pc-b-ghost", type: "button", onClick: imprimir }, "Imprimir / PDF")
-        )
+        ),
+        /* convite opcional (dez/2026): só aparece se o dados.js trouxer `encerramento.convite` — o mesmo
+           gancho do motor-passos (Mapeamento). Leva à hotpage da oficina: percurso → oficina → percurso. */
+        d.convite ? h("aside", { class: "pc-convite" },
+          h("h3", null, d.convite.titulo), h("p", { class: "p" }, d.convite.texto),
+          h("a", { class: "pc-b pc-b-cheio", href: d.convite.href }, d.convite.rotulo, h("span", { class: "pc-seta" }, "→"))) : null
       ),
       rodape("Orientações para conduzir com outras pessoas")
     );
