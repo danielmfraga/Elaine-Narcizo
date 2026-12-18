@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Teste — bonequinho narrador (boas-vindas)</title>
+<!-- PÁGINA DE TESTE (dez/2026) — endereço à parte, sem link no site, noindex.
+     GERADA por percurso/mapeamento/avatar/montar-publicacao.mjs a partir do teste.html:
+     não edite aqui; edite lá e rode o script de novo. Não depende de nada fora desta pasta. -->
+<style>
+  :root { --tinta: #2b2b2b; --papel: #fbf6ea; --acento: #e94e77; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--papel); color: var(--tinta);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+         display: flex; flex-direction: column; align-items: center; padding: 32px 16px; gap: 20px; }
+  h1 { font-size: 1.15rem; font-weight: 600; margin: 0; }
+  .palco { background: #fff; border-radius: 20px; padding: 12px; box-shadow: 0 2px 14px rgba(0,0,0,.08); }
+  .av-narrador { --av-tam: min(70vw, 340px); }
+  .controles { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: center; }
+  button.play { font: inherit; font-weight: 600; border: 0; border-radius: 999px; padding: 12px 26px;
+                background: var(--tinta); color: #fff; cursor: pointer; min-width: 10ch; }
+  button.play:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+  .barra { width: min(80vw, 380px); height: 6px; background: #e8e1d0; border-radius: 3px; overflow: hidden; }
+  .barra i { display: block; height: 100%; width: 0; background: var(--acento); }
+  .info { font: 13px/1.4 ui-monospace, Consolas, monospace; color: #666; }
+  label { font-size: 14px; display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .tira { display: flex; gap: 6px; }
+  .tira figure { margin: 0; text-align: center; font: 11px ui-monospace, Consolas, monospace; color: #888;
+                 border: 2px solid transparent; border-radius: 8px; background: #fff; padding: 2px; }
+  .tira figure.on { border-color: var(--acento); color: var(--tinta); }
+  .tira img { width: 56px; height: 56px; display: block; }
+  .texto { max-width: 34rem; font-size: 15px; color: #555; text-align: center; }
+  .aviso { font-size: 12px; color: #888; }
+  /* abas Versão 1 | Versão 2 (cada aba mantém o mesmo layout em coluna da página) */
+  .abas { display: flex; gap: 4px; background: #efe7d4; border-radius: 999px; padding: 4px; }
+  .abas button { font: inherit; font-size: 14px; font-weight: 600; border: 0; border-radius: 999px; padding: 8px 20px;
+                 background: transparent; color: #666; cursor: pointer; }
+  .abas button[aria-selected="true"] { background: #fff; color: var(--tinta); box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+  .abas button:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+  .aba { display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; }
+  .aba[hidden] { display: none; }
+  .av2-narrador, .av3-narrador { --av-tam: min(70vw, 340px); }
+  button.recomecar { font: inherit; font-size: 20px; line-height: 1; width: 44px; height: 44px; border-radius: 50%;
+                     border: 2px solid var(--tinta); background: #fff; color: var(--tinta); cursor: pointer; }
+  button.recomecar:hover { background: #f3ecdc; }
+  button.recomecar:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+  .novidade { font-size: 13px; color: #666; text-align: center; max-width: 30rem; margin: -8px 0 0; }
+</style>
+</head>
+<body>
+  <div class="abas" role="tablist" aria-label="Versões do bonequinho">
+    <button type="button" role="tab" id="aba-v1" aria-controls="v1" aria-selected="true">Versão 1</button>
+    <button type="button" role="tab" id="aba-v2" aria-controls="v2" aria-selected="false" tabindex="-1">Versão 2</button>
+    <button type="button" role="tab" id="aba-v3" aria-controls="v3" aria-selected="false" tabindex="-1">Versão 3</button>
+  </div>
+
+  <!-- ═════ VERSÃO 1 (aprovada — não mexer: avatar.js + boas-vindas-boca.js) ═════ -->
+  <section class="aba" id="v1" role="tabpanel" aria-labelledby="aba-v1">
+  <h1>Bonequinho narrador — teste com “boas-vindas.mp3”</h1>
+
+  <div class="palco" id="palco"></div>
+
+  <div class="controles">
+    <button class="play" id="play" type="button">▶ Ouvir</button>
+    <button class="recomecar" id="recomecar1" type="button" aria-label="Recomeçar do início" title="Recomeçar do início">↺</button>
+    <label><input type="checkbox" id="lento" /> metade da velocidade</label>
+  </div>
+  <div class="barra" aria-hidden="true"><i id="fio"></i></div>
+  <div class="info" id="info">0,0 s · quadro 1</div>
+
+  <div class="tira" id="tira" aria-hidden="true"></div>
+
+  <p class="texto">“É com imensa alegria que inicio esta jornada, e é uma verdadeira honra tê-la como companheira
+    neste percurso! Desejo que este processo enriqueça sua perspectiva sobre si mesma e o mundo ao seu redor,
+    proporcionando-lhe a ampliação de ideias, repertórios, criatividade e, consequentemente, mais alegria em sua
+    vida e em seu trabalho!”</p>
+  <p class="aviso">Voz criada com inteligência artificial, a partir de gravações da Elaine.</p>
+  </section>
+
+  <!-- ═════ VERSÃO 2 (avatar-v2.js: piscada mais frequente + braços gesticulando) ═════ -->
+  <section class="aba" id="v2" role="tabpanel" aria-labelledby="aba-v2" hidden>
+    <h1>Versão 2 — mesma boca, piscada mais frequente e braços</h1>
+    <p class="novidade">Pisca ~24% mais que a Versão 1 (em média a cada 3,8 s, contra 4,8 s). Os braços gesticulam de leve
+      enquanto ela fala e quase param nas pausas.</p>
+
+    <div class="palco" id="palco2"></div>
+
+    <div class="controles">
+      <button class="play" id="play2" type="button">▶ Ouvir</button>
+      <button class="recomecar" id="recomecar2" type="button" aria-label="Recomeçar do início" title="Recomeçar do início">↺</button>
+      <label><input type="checkbox" id="lento2" /> metade da velocidade</label>
+    </div>
+    <div class="barra" aria-hidden="true"><i id="fio2"></i></div>
+    <div class="info" id="info2">0,0 s · quadro 1 · braços 0,0° / 0,0°</div>
+
+    <div class="tira" id="tira2" aria-hidden="true"></div>
+
+    <p class="aviso">Voz criada com inteligência artificial, a partir de gravações da Elaine.</p>
+  </section>
+
+  <!-- ═════ VERSÃO 3 (avatar-v3.js: igual à V2, braços ~25% mais soltos) ═════ -->
+  <section class="aba" id="v3" role="tabpanel" aria-labelledby="aba-v3" hidden>
+    <h1>Versão 3 — igual à 2, com os braços um pouco mais soltos</h1>
+    <p class="novidade">Mesma boca e mesma piscada da Versão 2. Os braços gesticulam ~25% mais,
+      sempre colados ao corpo, e quase param nas pausas.</p>
+
+    <div class="palco" id="palco3"></div>
+
+    <div class="controles">
+      <button class="play" id="play3" type="button">▶ Ouvir</button>
+      <button class="recomecar" id="recomecar3" type="button" aria-label="Recomeçar do início" title="Recomeçar do início">↺</button>
+      <label><input type="checkbox" id="lento3" /> metade da velocidade</label>
+    </div>
+    <div class="barra" aria-hidden="true"><i id="fio3"></i></div>
+    <div class="info" id="info3">0,0 s · quadro 1 · braços 0,0° / 0,0°</div>
+
+    <div class="tira" id="tira3" aria-hidden="true"></div>
+
+    <p class="aviso">Voz criada com inteligência artificial, a partir de gravações da Elaine.</p>
+  </section>
+
+<script src="boas-vindas-boca.js?v=1"></script>
+<script src="avatar.js?v=1"></script>
+<script>
+  (function () {
+    var NOMES = ["fechada", "A", "O", "E", "meio", "pisca"];
+    var a = new Audio("boas-vindas.mp3");
+    a.preload = "auto";
+    window.__audioV1 = a;   /* só pro botão "recomeçar" e pra troca de aba (o resto da V1 não mudou) */
+
+    var tira = document.getElementById("tira"), figs = [];
+    for (var i = 1; i <= 6; i++) {
+      var f = document.createElement("figure");
+      f.innerHTML = '<img src="quadro-' + i + '.png" alt=""><figcaption>' + i + " " + NOMES[i - 1] + "</figcaption>";
+      tira.appendChild(f); figs.push(f);
+    }
+    var info = document.getElementById("info"), qAtual = 1;
+    function escreveInfo() { info.textContent = a.currentTime.toFixed(1).replace(".", ",") + " s · quadro " + qAtual; }
+
+    var av = AvatarNarrador.criar({
+      pasta: "", boca: "boas-vindas", audio: a,
+      aoTrocar: function (q) {
+        figs.forEach(function (f, k) { f.classList.toggle("on", k === q - 1); });
+        qAtual = q; escreveInfo();
+      }
+    });
+    document.getElementById("palco").appendChild(av.el);
+
+    var b = document.getElementById("play"), fio = document.getElementById("fio");
+    b.addEventListener("click", function () {
+      if (a.paused) a.play().catch(function (e) { b.textContent = "Não tocou: " + e.name; });
+      else a.pause();
+    });
+    a.addEventListener("play", function () { b.textContent = "❚❚ Pausar"; });
+    a.addEventListener("pause", function () { if (!a.ended) b.textContent = "▶ Continuar"; });
+    a.addEventListener("ended", function () { b.textContent = "↻ Ouvir de novo"; });
+    a.addEventListener("timeupdate", function () {
+      if (a.duration) fio.style.width = (a.currentTime / a.duration * 100) + "%";
+      escreveInfo();
+    });
+    document.getElementById("lento").addEventListener("change", function (e) {
+      a.playbackRate = e.target.checked ? 0.5 : 1;
+    });
+    if (!window.AVATAR_BOCA) info.textContent = "⚠ boas-vindas-boca.js não carregou";
+  })();
+</script>
+
+<!-- ═════ VERSÃO 2 ═════ -->
+<script src="bracos-v2.js?v=1"></script>
+<script src="avatar-v2.js?v=1"></script>
+<script>
+  (function () {
+    var NOMES = ["fechada", "A", "O", "E", "meio", "pisca"];
+    var a = new Audio("boas-vindas.mp3");
+    a.preload = "auto";
+    window.__audioV2 = a;
+
+    var tira = document.getElementById("tira2"), figs = [];
+    for (var i = 1; i <= 6; i++) {
+      var f = document.createElement("figure");
+      f.innerHTML = '<img src="quadro-' + i + '.png" alt=""><figcaption>' + i + " " + NOMES[i - 1] + "</figcaption>";
+      tira.appendChild(f); figs.push(f);
+    }
+    var info = document.getElementById("info2"), qAtual = 1, angE = 0, angD = 0;
+    function n1(v) { return v.toFixed(1).replace(".", ","); }
+    function escreveInfo() { info.textContent = n1(a.currentTime) + " s · quadro " + qAtual + " · braços " + n1(angE) + "° / " + n1(angD) + "°"; }
+
+    var av = AvatarNarradorV2.criar({
+      pasta: "", boca: "boas-vindas", audio: a,
+      aoTrocar: function (q) {
+        figs.forEach(function (f, k) { f.classList.toggle("on", k === q - 1); });
+        qAtual = q; escreveInfo();
+      },
+      aoGirar: function (e, d) { angE = e; angD = d; }
+    });
+    document.getElementById("palco2").appendChild(av.el);
+
+    var b = document.getElementById("play2"), fio = document.getElementById("fio2");
+    b.addEventListener("click", function () {
+      if (a.paused) a.play().catch(function (e) { b.textContent = "Não tocou: " + e.name; });
+      else a.pause();
+    });
+    a.addEventListener("play", function () { b.textContent = "❚❚ Pausar"; });
+    a.addEventListener("pause", function () { if (!a.ended) b.textContent = "▶ Continuar"; });
+    a.addEventListener("ended", function () { b.textContent = "↻ Ouvir de novo"; });
+    a.addEventListener("timeupdate", function () {
+      if (a.duration) fio.style.width = (a.currentTime / a.duration * 100) + "%";
+      escreveInfo();
+    });
+    document.getElementById("lento2").addEventListener("change", function (e) {
+      a.playbackRate = e.target.checked ? 0.5 : 1;
+    });
+    if (!window.AVATAR_BRACOS) info.textContent = "⚠ bracos-v2.js não carregou";
+  })();
+</script>
+
+<!-- ═════ VERSÃO 3 ═════ -->
+<script src="avatar-v3.js?v=1"></script>
+<script>
+  (function () {
+    var NOMES = ["fechada", "A", "O", "E", "meio", "pisca"];
+    var a = new Audio("boas-vindas.mp3");
+    a.preload = "auto";
+    window.__audioV3 = a;
+
+    var tira = document.getElementById("tira3"), figs = [];
+    for (var i = 1; i <= 6; i++) {
+      var f = document.createElement("figure");
+      f.innerHTML = '<img src="quadro-' + i + '.png" alt=""><figcaption>' + i + " " + NOMES[i - 1] + "</figcaption>";
+      tira.appendChild(f); figs.push(f);
+    }
+    var info = document.getElementById("info3"), qAtual = 1, angE = 0, angD = 0;
+    function n1(v) { return v.toFixed(1).replace(".", ","); }
+    function escreveInfo() { info.textContent = n1(a.currentTime) + " s · quadro " + qAtual + " · braços " + n1(angE) + "° / " + n1(angD) + "°"; }
+
+    var av = AvatarNarradorV3.criar({
+      pasta: "", boca: "boas-vindas", audio: a,
+      aoTrocar: function (q) {
+        figs.forEach(function (f, k) { f.classList.toggle("on", k === q - 1); });
+        qAtual = q; escreveInfo();
+      },
+      aoGirar: function (e, d) { angE = e; angD = d; }
+    });
+    document.getElementById("palco3").appendChild(av.el);
+
+    var b = document.getElementById("play3"), fio = document.getElementById("fio3");
+    b.addEventListener("click", function () {
+      if (a.paused) a.play().catch(function (e) { b.textContent = "Não tocou: " + e.name; });
+      else a.pause();
+    });
+    a.addEventListener("play", function () { b.textContent = "❚❚ Pausar"; });
+    a.addEventListener("pause", function () { if (!a.ended) b.textContent = "▶ Continuar"; });
+    a.addEventListener("ended", function () { b.textContent = "↻ Ouvir de novo"; });
+    a.addEventListener("timeupdate", function () {
+      if (a.duration) fio.style.width = (a.currentTime / a.duration * 100) + "%";
+      escreveInfo();
+    });
+    document.getElementById("lento3").addEventListener("change", function (e) {
+      a.playbackRate = e.target.checked ? 0.5 : 1;
+    });
+  })();
+</script>
+
+<!-- ═════ RECOMEÇAR (↺, nas três abas): volta o áudio ao 0 e toca de novo. A animação segue o
+     tempo do áudio, então volta junto pro começo. ═════ -->
+<script>
+  (function () {
+    [["recomecar1", "__audioV1"], ["recomecar2", "__audioV2"], ["recomecar3", "__audioV3"]].forEach(function (par) {
+      var b = document.getElementById(par[0]);
+      b.addEventListener("click", function () {
+        var a = window[par[1]];
+        if (!a) return;
+        try { a.currentTime = 0; } catch (e) {}
+        var p = a.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+    });
+  })();
+</script>
+
+<!-- ═════ ABAS: troca de versão (pausa o áudio da aba que sai). #v2 / #v3 no endereço abre direto na versão. ═════ -->
+<script>
+  (function () {
+    var abas = ["aba-v1", "aba-v2", "aba-v3"].map(function (id) { return document.getElementById(id); });
+    var audios = ["__audioV1", "__audioV2", "__audioV3"];
+    function pausaTudo() {
+      audios.forEach(function (n) { var a = window[n]; if (a && !a.paused) a.pause(); });
+    }
+    function abre(k, foco) {
+      pausaTudo();
+      abas.forEach(function (b, j) {
+        var on = j === k;
+        b.setAttribute("aria-selected", on ? "true" : "false");
+        b.tabIndex = on ? 0 : -1;
+        document.getElementById(b.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (foco) abas[k].focus();
+      try { history.replaceState(null, "", "#v" + (k + 1)); } catch (e) {}
+    }
+    abas.forEach(function (b, k) {
+      b.addEventListener("click", function () { abre(k); });
+      b.addEventListener("keydown", function (e) {
+        var n = abas.length;
+        if (e.key === "ArrowRight") { e.preventDefault(); abre((k + 1) % n, true); }
+        else if (e.key === "ArrowLeft") { e.preventDefault(); abre((k + n - 1) % n, true); }
+        else if (e.key === "Home") { e.preventDefault(); abre(0, true); }
+        else if (e.key === "End") { e.preventDefault(); abre(n - 1, true); }
+      });
+    });
+    var m = /^#v([123])$/.exec(location.hash);
+    if (m && m[1] !== "1") abre(+m[1] - 1);
+  })();
+</script>
+</body>
+</html>

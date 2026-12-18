@@ -44,6 +44,11 @@
       "source": "/engenhoca",
       "destination": "/engenhoca/",
       "permanent": false
+    },
+    {
+      "source": "/teste-narrador",
+      "destination": "/teste-narrador/",
+      "permanent": false
     }
   ],
   "headers": [
@@ -58,6 +63,15 @@
     },
     {
       "source": "/engenhoca/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/teste-narrador/(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
